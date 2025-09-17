@@ -1,0 +1,65 @@
+# Core FastAPI and ASGI
+fastapi==0.108.0
+uvicorn[standard]==0.25.0
+python-multipart==0.0.6
+
+# Database and Storage (Compatible versions)
+pinecone-client==3.2.2
+psycopg2-binary==2.9.9
+
+# LangChain Ecosystem (Latest compatible versions)
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-core==0.1.52
+langchain-text-splitters==0.0.1
+langchain-pinecone==0.1.1
+
+# Model Providers (Latest compatible versions)
+langchain-ollama==0.1.1
+langchain-groq==0.1.4
+langchain-openai==0.1.8
+langchain-google-genai==1.0.6
+
+# LangGraph for Memory and State Management
+langgraph==0.0.55
+
+# Document Processing
+PyMuPDF==1.23.26
+pypdf==3.17.4
+python-docx==1.1.0
+unstructured[local-inference]==0.11.8
+
+# ML and NLP
+spacy==3.7.2
+langdetect==1.0.9
+
+# Translation Services
+googletrans==4.0.0rc1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.24.4
+
+# HTTP Requests and APIs
+httpx==0.25.2
+requests==2.31.0
+
+# Environment and Configuration
+python-dotenv==1.0.0
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# Async and Concurrency
+aiofiles==23.2.1
+
+# Utilities
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+colorama==0.4.6
+
+# Development and Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Logging
+loguru==0.7.2

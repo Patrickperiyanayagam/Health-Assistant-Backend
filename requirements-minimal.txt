@@ -1,0 +1,22 @@
+# Core FastAPI and ASGI
+fastapi==0.108.0
+uvicorn[standard]==0.25.0
+python-multipart==0.0.6
+
+# Environment and Configuration
+python-dotenv==1.0.0
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# HTTP Requests and APIs
+httpx==0.25.2
+requests==2.31.0
+
+# Async and Concurrency
+aiofiles==23.2.1
+
+# Utilities
+colorama==0.4.6
+
+# Logging
+loguru==0.7.2
